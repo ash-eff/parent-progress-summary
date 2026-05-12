@@ -6,7 +6,7 @@ A web app that transforms raw student grade data and teacher notes into warm, ja
 
 ## What it does
 
-Teachers fill out a form with a student's grades, attendance, and observations. The app sends that data to Claude, which rewrites it as a personalized letter — translating educator jargon ("below grade-level proficiency", "executive functioning deficits") into clear, encouraging language a parent can read and act on.
+Teachers fill out a form with a student's grades, attendance, and observations. The app sends that data to Claude, which rewrites it as a personalized letter, translating educator jargon ("below grade-level proficiency", "executive functioning deficits") into clear, encouraging language a parent can read and act on.
 
 ## Features
 
